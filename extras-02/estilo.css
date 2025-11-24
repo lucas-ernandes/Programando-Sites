@@ -1,0 +1,54 @@
+body {
+/* altura da linha*/
+    line-height: 1.4;
+}
+h1, h2 {
+/* fonte do texto*/
+    font-family: arial;
+}
+h1 {
+    color: white;
+    /* cor de fundo*/
+    background-color: black;
+    /* tamanho da fonte*/
+    font-size: 5rem;
+    /* texto alinhado*/
+    text-align: center;
+}
+
+h2 {
+    color: darkslategray;
+}
+p {
+    color: darkcyan;
+}
+
+.direita {
+    text-align: right;
+}
+
+.justificativa {
+    text-align: justify;
+}
+
+.negrito-sublinhado {
+    /* espessura da fonte*/
+    font-weight: bold;
+    /* decoração de texto*/
+    text-decoration: underline;
+}
+
+h1{
+    color: white;
+    background-color: rgb(160, 8, 8);
+    font-size: 5rem;
+    text-align: center;
+}
+
+h2 {
+    color: rgb(70, 73, 73)
+}
+
+p{
+    color: rgb(191, 207, 72);
+}
