@@ -1,0 +1,23 @@
+body{
+    background: black;
+    background-image: url('/Exercicio-04/imagens/imagens/fundo_neo.jpg');
+    background-repeat: repeat-y;
+    background-position: right top;
+}
+
+h1{
+    font-family: arial;
+    color: white;
+    font-style: italic;
+    background-image: url('/Exercicio-04/imagens/imagens/fundo_matrix.jpg');
+    width: 88%;
+}
+.sla{
+    text-align: right;
+}
+p{
+    font-family: Verdana;
+    color: lightgreen;
+    width: 88%;
+    line-height: 1.2;
+}
