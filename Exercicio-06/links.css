@@ -1,0 +1,32 @@
+.icones{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 10px; 
+}
+.icones li{
+    display: inline-block;
+}
+
+.icones a {
+    width: 40px;
+    height: 40px;
+    display: block;
+    text-indent: -99999px;
+    background-size: cover;
+    background-position: center;
+}
+.icones a.instagram {
+    background-image: url("img/image.png");
+}
+
+.icones a.github {
+    background-image: url('https://imgs.search.brave.com/sh5PuFXLcGhiLLCFihElNDXIBoNiglcQ4tT89Cb7rBc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMuc3RpY2twbmcu/Y29tL2ltYWdlcy81/ODQ3Zjk4ZmNlZjEw/MTRjMGI1ZTQ4YzAu/cG5n');
+}
+
+a:link, a:visited {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover, a:active { color: lightblue; text-decoration: underline;}
