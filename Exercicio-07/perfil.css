@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed&display=swap');
+
+body{
+    font-family: Arial;
+}
+
+h1, p{
+    font-family: 'Sofia Sans Condensed';
+    letter-spacing: 0.5rem;
+}
+
+p{
+    text-align: center;
+}
+img{
+    width: 8rem;
+    height: 8rem;
+}
+
+h1{
+    background-color: #04779e;
+    color: azure;
+}
+
+a:link, a:visited{
+    color: #04779e;
+    text-decoration: none;
+}
