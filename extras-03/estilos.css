@@ -1,0 +1,25 @@
+/* Configuração do fundo e estilo do corpo*/
+body{
+    background: linear-gradient(to bottom, #f7cac9, #92a8d1);
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+h1{
+    text-align: center;
+    font-size: 3em;
+}
+
+h2{
+    color: #f30b07;
+    text-align: center;
+    font-style: italic;
+    font-size: 2em;
+
+}
+
+p{
+    font-size: 1.2em;
+    line-height: 1.5em;
+    text-align: justify;
+}
