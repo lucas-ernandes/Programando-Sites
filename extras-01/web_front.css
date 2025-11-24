@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Tilt+Neon&display=swap');
+
+body{
+    font-size: 1rem;
+    font-family: arial;
+    background-image: linear-gradient(to left, #b3cce2, #d9ccc1);
+}
+h1{
+    font-size: 3rem;
+    letter-spacing: .5rem;
+    text-align: center;
+    background-color: #005eb0;
+    color: #d9ccc1;
+}
+h2{
+    font-size: 1.5rem;
+    background-color: #005eb0;
+    color: #d9ccc1;
+}
+p{
+    font-size: 1.0rem;
+    color: #024059;
+}
+
+.font, .autor{
+    font-family: 'Tilt Neon';
+    text-align: justify;
+    line-height: 1.5;
+    padding: 1rem;
+}
+
+.ely, .data{
+    text-align: right;
+    color: darkslategray;
+    font-size: .8rem;
+    font-style: italic;
+}
+.data{
+    text-align: left;
+}
+
+.autor{
+    font-style: italic;
+    color: black;
+    font-weight: bold;
+}
