@@ -1,1 +1,7 @@
-Tentando ser o mior de todos... SIIUUUUUU
+*Toda introdução de HTML e CSS
+
+-Texto;
+-Lista;
+-Imagem;
+-Personalização fonte;
+-Corpo da pagina;
